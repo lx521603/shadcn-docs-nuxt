@@ -1,7 +1,9 @@
 <template>
-  <CollapsibleRoot v-slot="{ open }" v-bind="forwarded">
-    <slot :open="open" />
-  </CollapsibleRoot>
+  <ClientOnly>
+    <CollapsibleRoot v-slot="{ open }" v-bind="forwarded">
+      <slot :open="open" />
+    </CollapsibleRoot>
+  </ClientOnly>
 </template>
 
 <script setup lang="ts">
