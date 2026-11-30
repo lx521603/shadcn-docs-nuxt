@@ -1,7 +1,9 @@
 <template>
-  <AvatarRoot :class="cn(avatarVariant({ size, shape }), props.class)">
-    <slot />
-  </AvatarRoot>
+  <ClientOnly>
+    <AvatarRoot :class="cn(avatarVariant({ size, shape }), props.class)">
+      <slot />
+    </AvatarRoot>
+  </ClientOnly>
 </template>
 
 <script setup lang="ts">

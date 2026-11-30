@@ -1,12 +1,14 @@
 <template>
-  <UiAccordion
-    :type
-    :collapsible
-    :default-value="defaultValue"
-    class="[&:not(:first-child)]:mt-5"
-  >
-    <slot />
-  </UiAccordion>
+  <ClientOnly>
+    <UiAccordion
+      :type
+      :collapsible
+      :default-value="defaultValue"
+      class="[&:not(:first-child)]:mt-5"
+    >
+      <slot />
+    </UiAccordion>
+  </ClientOnly>
 </template>
 
 <script setup lang="ts">
