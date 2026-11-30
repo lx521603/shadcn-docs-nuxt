@@ -30,7 +30,9 @@
     <NuxtPage />
   </div>
 
-  <Toaster />
+  <ClientOnly>
+    <Toaster />
+  </ClientOnly>
   <LayoutFooter />
 </template>
 

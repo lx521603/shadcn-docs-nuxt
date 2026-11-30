@@ -109,27 +109,6 @@ icon: lucide:newspaper
 ::
 
 ::card-group{:cols="3"}
- 
-  
-
-  ::card
-  ---
-  img: https://p6-novel.byteimg.com/novel-pic/912a0893292593dd9aa1b41333e0cee0~tplv-shrink:640:0.webp
-  ---
-  #title
-  符仙人：符道之祖
-
-  #description
-  2026年12月1日，第18季
-
-
-  #footer
-  2026 年 11 月 22 日
-  ::
-
-::
-
-::card-group{:cols="3"}
   ::card
   ---
   img: https://p3-novel.byteimg.com/novel-pic/d3bbd221487dca64e19d27a1727e0f58~tplv-shrink:640:0.webp

@@ -46,7 +46,7 @@
     "lint:fix": "eslint . --fix"
   },
   "dependencies": {
-    "@iconify-json/lucide": "^1.2.158",
+    "@iconify-json/lucide": "^1.2.161",
     "@iconify-json/vscode-icons": "^1.2.98",
     "@nuxt/fonts": "^1.2.0",
     "@nuxt/icon": "^2.6.2",
@@ -62,7 +62,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "mermaid": "^12.3.0",
-    "nuxt-og-image": "^7.0.7",
+    "nuxt-og-image": "^7.2.1",
     "reka-ui": "2.11.0",
     "shadcn-docs-nuxt": "^1.2.2",
     "shadcn-nuxt": "2.9.0",
@@ -74,10 +74,10 @@
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
     "@iconify/utils": "^3.1.7",
-    "@nuxt/kit": "^4.6.4",
+    "@nuxt/kit": "^4.7.0",
     "@vueuse/core": "^15.0.0",
     "@vueuse/nuxt": "^15.0.0",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "minisearch": "^7.2.0",
     "nuxt": "^4.7.0",
     "pkg-pr-new": "^0.0.93",

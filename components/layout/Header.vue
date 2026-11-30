@@ -10,13 +10,21 @@
       }"
     >
       <LayoutHeaderLogo class="hidden flex-1 md:flex" />
-      <LayoutMobileNav />
+      <ClientOnly>
+        <LayoutMobileNav />
+      </ClientOnly>
       <LayoutHeaderLogo v-if="config.header.showTitleInMobile" class="flex md:hidden" />
-      <LayoutHeaderNav class="hidden flex-1 lg:flex" />
+      <ClientOnly>
+        <LayoutHeaderNav class="hidden flex-1 lg:flex" />
+      </ClientOnly>
       <div class="flex flex-1 justify-end gap-2">
-        <LayoutSearchButton v-if="!config.search.inAside && config.search.style === 'input'" />
+        <ClientOnly>
+          <LayoutSearchButton v-if="!config.search.inAside && config.search.style === 'input'" />
+        </ClientOnly>
         <div class="flex">
-          <LayoutSearchButton v-if="!config.search.inAside && config.search.style === 'button'" />
+          <ClientOnly>
+            <LayoutSearchButton v-if="!config.search.inAside && config.search.style === 'button'" />
+          </ClientOnly>
           <LangSwitcher v-if="i18nEnabled" />
           <ThemePopover v-if="config.theme.customizable" />
           <DarkModeToggle v-if="config.header.darkModeToggle" />
