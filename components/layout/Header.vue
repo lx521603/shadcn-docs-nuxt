@@ -51,7 +51,9 @@
       <LayoutHeaderTopLevelNav />
     </div>
     <div v-if="showToc" class="lg:hidden">
-      <LayoutToc is-small />
+      <ClientOnly>
+        <LayoutToc is-small />
+      </ClientOnly>
     </div>
   </header>
 </template>
