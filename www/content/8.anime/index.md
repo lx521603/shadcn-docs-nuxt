@@ -169,6 +169,19 @@ icon: lucide:newspaper
   #footer
   2026 年 12 月 01 日
   ::
+  
+  ::card
+  ---
+  img: https://p6-novel.byteimg.com/novel-pic/01896fbfd49e7d407386abe53e98d44d~tplv-shrink:640:0.webp
+  ---
+  #title
+  苟在修仙世界当反派
 
+  #description
+  2026年12月18日，第4季
+
+  #footer
+  2026 年 12 月 02 日
+  ::
 
 ::
