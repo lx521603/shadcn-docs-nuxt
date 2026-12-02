@@ -154,3 +154,21 @@ icon: lucide:newspaper
   ::
 
 ::
+
+::card-group{:cols="3"}
+  ::card
+  ---
+  img: https://p3-novel.byteimg.com/novel-pic/30ccf5195bd0a8bf35d65338d570b011~tplv-shrink:640:0.webp
+  ---
+  #title
+  谁让这个悍匪修仙的！
+
+  #description
+  2026年12月15日，第7季
+
+  #footer
+  2026 年 12 月 01 日
+  ::
+
+
+::

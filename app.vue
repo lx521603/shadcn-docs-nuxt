@@ -37,7 +37,7 @@
 </template>
 
 <script setup lang="ts">
-import Toaster from '@/components/ui/toast/Toaster.vue';
+
 
 const { page } = useContent();
 const config = useConfig();
