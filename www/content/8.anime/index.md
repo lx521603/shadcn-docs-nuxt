@@ -184,4 +184,18 @@ icon: lucide:newspaper
   2026 年 12 月 02 日
   ::
 
+  ::card
+  ---
+  img: https://p6-novel.byteimg.com/novel-pic/d8156172e3d961e9789cbd54aca5dfd4~tplv-shrink:640:0.webp
+  ---
+  #title
+  凡人修仙之一罐灵草到道祖
+
+  #description
+  2026年12月03日，第44季
+
+  #footer
+  2026 年 12 月 02 日
+  ::
+
 ::
