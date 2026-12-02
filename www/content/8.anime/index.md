@@ -199,3 +199,22 @@ icon: lucide:newspaper
   ::
 
 ::
+
+::card-group{:cols="3"}
+  ::card
+  ---
+  img: https://p3-novel.byteimg.com/novel-pic/866045371753c8c0babd4c96fee62bd5~tplv-shrink:640:0.webp
+  ---
+  #title
+  凡人修仙：我靠小树苗逆仙途
+
+  #description
+  2026年12月20日，第11季
+
+  #footer
+  2026 年 12 月 02 日
+  ::
+  
+
+
+::
