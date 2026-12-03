@@ -49,7 +49,7 @@ icon: lucide:newspaper
   五灵根修仙：我有一个吞噬空间
 
   #description
-  2026年12月15日，第10季
+  2026年12月20日，第11季
 
 
 
@@ -172,13 +172,13 @@ icon: lucide:newspaper
   
   ::card
   ---
-  img: https://p6-novel.byteimg.com/novel-pic/01896fbfd49e7d407386abe53e98d44d~tplv-shrink:640:0.webp
+  img: https://p3-novel.byteimg.com/novel-pic/866045371753c8c0babd4c96fee62bd5~tplv-shrink:640:0.webp
   ---
   #title
-  苟在修仙世界当反派
+  凡人修仙：我靠小树苗逆仙途
 
   #description
-  2026年12月18日，第4季
+  2026年12月20日，第11季
 
   #footer
   2026 年 12 月 02 日
@@ -200,21 +200,3 @@ icon: lucide:newspaper
 
 ::
 
-::card-group{:cols="3"}
-  ::card
-  ---
-  img: https://p3-novel.byteimg.com/novel-pic/866045371753c8c0babd4c96fee62bd5~tplv-shrink:640:0.webp
-  ---
-  #title
-  凡人修仙：我靠小树苗逆仙途
-
-  #description
-  2026年12月20日，第11季
-
-  #footer
-  2026 年 12 月 02 日
-  ::
-  
-
-
-::
