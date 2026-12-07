@@ -200,3 +200,21 @@ icon: lucide:newspaper
 
 ::
 
+::card-group{:cols="3"}
+  ::card
+  ---
+  img: https://p6-novel.byteimg.com/novel-pic/4f6fd293a018850ed4f0f1c2b97d3c5b~tplv-shrink:640:0.webp
+  ---
+  #title
+  符仙人：符道之祖
+
+  #description
+  
+
+  #footer
+  2026 年 12 月 04 日
+  ::
+  
+ 
+::
+
