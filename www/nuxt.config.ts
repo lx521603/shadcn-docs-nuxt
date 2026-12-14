@@ -15,6 +15,9 @@ export default defineNuxtConfig({
       },
     ],
   },
+  routeRules: {
+    '/_og/**': { prerender: false },
+  },
   content: {
     highlight: {
       langs: ['mdc', 'mermaid', 'tsx'],
