@@ -274,7 +274,7 @@ importers:
         specifier: ^15.1.0
         version: 15.1.0(cd96bbc260e97c00ea6fbbef147ad5de)
       eslint:
-        specifier: ^10.17.0
+        specifier: ^10.16.0
         version: 10.17.0(jiti@2.7.0)(supports-color@10.2.2)
       minisearch:
         specifier: ^7.2.0
