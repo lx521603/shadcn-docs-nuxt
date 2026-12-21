@@ -15,6 +15,7 @@ icon: lucide:newspaper
   聚宝仙盆之杂灵根才是真BOSS
 
   #description
+  2027年1月1日，第18季<br>
   2026年12月19日，第18季<br>
   2026年11月28日，第17季
 
@@ -32,6 +33,7 @@ icon: lucide:newspaper
   万妖图录传
 
   #description
+  2027年1月16日，第16季<br>
   2026年12月18日，第16季<br>
   2026年11月28日，第15季
 
@@ -82,7 +84,7 @@ icon: lucide:newspaper
   枯骨成仙
 
   #description
-  2026年11月29日，第10季
+  2026年12月24日，第12季
 
 
 
@@ -209,7 +211,7 @@ icon: lucide:newspaper
   符仙人：符道之祖
 
   #description
-  
+  2026 年 12 月 29 日,第20季
 
   #footer
   2026 年 12 月 04 日
