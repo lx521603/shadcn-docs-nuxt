@@ -136,6 +136,7 @@ icon: lucide:newspaper
   问鼎仙途：踏碎仙凡
 
   #description
+  2027年1月5日，第9季<br>
   2026年12月11日，第8季
 
 
