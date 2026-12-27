@@ -70,7 +70,7 @@ icon: lucide:newspaper
   山海藏墟，无眼窥天
 
   #description
-  2027年1月30日，第2季
+  2027年1月5日，第3季
 
   #footer
   2026 年 11 月 20 日
@@ -84,6 +84,7 @@ icon: lucide:newspaper
   枯骨成仙
 
   #description
+  2026年1月15日，第13季<br>
   2026年12月24日，第12季
 
 
@@ -120,6 +121,7 @@ icon: lucide:newspaper
   天道余途：苍途问道
 
   #description
+  2026年1月15日，第7季<br>
   2026年12月12日，第6季
 
   #footer
