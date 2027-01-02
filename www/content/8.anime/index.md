@@ -164,13 +164,13 @@ icon: lucide:newspaper
 ::card-group{:cols="3"}
   ::card
   ---
-  img: https://p3-novel.byteimg.com/novel-pic/30ccf5195bd0a8bf35d65338d570b011~tplv-shrink:640:0.webp
+  img: https://p3-reading-sign.fqnovelpic.com/novel-pic/84006653f9eec2c075dd3f5ffe7e0a33~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1804063918&x-signature=TiemaWciSrFHOflxts3dcFttSxs%3D
   ---
   #title
-  谁让这个悍匪修仙的！
+  谁让这个文盲修仙的
 
   #description
-  2026年12月15日，第7季
+  2027年1月17日，第10季
 
   #footer
   2026 年 12 月 01 日
@@ -215,6 +215,7 @@ icon: lucide:newspaper
   符仙人：符道之祖
 
   #description
+  2027 年 1 月 29 日,第21季
   2026 年 12 月 29 日,第20季
 
   #footer
